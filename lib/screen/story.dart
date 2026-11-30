@@ -225,7 +225,7 @@ class _StoryCarouselCardState extends State<StoryCarouselCard> {
       try{
         final patient = await PatientDBHelper.getPatientsByCID(int.parse(civilID));
 
-        if (patient != null) {
+        if (patient != null && _commentController.text != "") {
           print('patient exist');
 
           final newComment = { //create new patient
