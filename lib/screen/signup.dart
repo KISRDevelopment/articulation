@@ -20,7 +20,7 @@ class _SignupPageState extends State<SignupPage> {
   TextEditingController _civilIDController = TextEditingController();
   TextEditingController _fistNameController = TextEditingController();
   TextEditingController _lastNameController = TextEditingController();
-  TextEditingController _fileNumController = TextEditingController();
+  //TextEditingController _fileNumController = TextEditingController();
   TextEditingController _ageController = TextEditingController();
   
 
@@ -60,7 +60,7 @@ class _SignupPageState extends State<SignupPage> {
           'civil_id': int.parse(_civilIDController.text),
           'first_name': _fistNameController.text,
           'last_name': _lastNameController.text,
-          'file_number':int.parse( _fileNumController.text),
+          //'file_number':int.parse( _fileNumController.text),
           'age': int.parse(_ageController.text)
           //'score': '',
           //'login_date': _loginDate.toIso8601String(),
@@ -110,7 +110,7 @@ class _SignupPageState extends State<SignupPage> {
         );
       } else {
         setState(() {
-          _civilIDError = 'هذا الرقم المدني مسجل مسبقا ';
+          _civilIDError = 'هذا رمز المستخدم مسجل مسبقا ';
         });
       }
       } catch (e) {}
@@ -141,10 +141,10 @@ class _SignupPageState extends State<SignupPage> {
                   TextFormField(
                     controller: _civilIDController,
                     keyboardType: TextInputType.number,
-                    //limiting the number of digits to reach only 12
+                    //limiting the number of digits to reach only 6
                     inputFormatters: [
                       FilteringTextInputFormatter.digitsOnly,
-                      LengthLimitingTextInputFormatter(12),
+                      LengthLimitingTextInputFormatter(6),
                     ],
                     //textAlign: TextAlign.right,
                     cursorColor: Colors.black,
@@ -153,8 +153,8 @@ class _SignupPageState extends State<SignupPage> {
                       focusedBorder: OutlineInputBorder(borderSide: BorderSide(color: Colors.black)),
                       filled: true,
                       fillColor: Colors.white,
-                      helperText: 'يجب إدخال الرقم المدني ١٢ رقما',
-                      labelText: 'الرقم المدني',
+                      helperText: 'يجب إدخال رمز المستخدم 6 رقما',
+                      labelText: 'رمز المستخدم',
 
                       errorText: _civilIDError,
                       
@@ -179,11 +179,11 @@ class _SignupPageState extends State<SignupPage> {
                     //maxLines: 2,
                     validator: (value) {
                       if (value == null || value.isEmpty) {
-                        return 'يرجى إدخال الرقم المدني';
+                        return 'يرجى إدخال رمز المستخدم';
                       }
 
-                      if (value.length != 12){
-                        return 'يجب أن يكون الرقم المدني من ١٢ رقما';
+                      if (value.length != 6){
+                        return 'يجب أن يكون رمز المستخدم من ٦ رقما';
                       }
                       return null;
                     },
@@ -244,7 +244,7 @@ class _SignupPageState extends State<SignupPage> {
                       return null;
                     },
                   ),
-SizedBox(height: 20,),
+/*SizedBox(height: 20,),
                   TextFormField(
                     controller: _fileNumController,
                     cursorColor: Colors.black,
@@ -271,7 +271,7 @@ SizedBox(height: 20,),
                       }
                       return null;
                     },
-                  ),
+                  ),*/
 SizedBox(height: 20,),
                   TextFormField(
                     controller: _ageController,
