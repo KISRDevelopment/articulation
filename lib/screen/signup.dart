@@ -16,6 +16,8 @@ class SignupPage extends StatefulWidget {
 class _SignupPageState extends State<SignupPage> {
   List<Map<String, dynamic>> _patients = [];
   final _formKey = GlobalKey<FormState>();
+  //NOTE: civilID is kept the same without changing the name, however we changed how
+  //look to the user and how it behaves.
   String? _civilIDError;
   TextEditingController _civilIDController = TextEditingController();
   TextEditingController _fistNameController = TextEditingController();
