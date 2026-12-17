@@ -22,7 +22,7 @@ class PatientDBHelper{
         civil_id INTEGER PRIMARY KEY, 
         first_name TEXT, 
         last_name TEXT,
-        file_number INTEGER NOT NULL,
+       
         age INTEGER NOT NULL
         )''');
 
@@ -91,15 +91,15 @@ class PatientDBHelper{
   static Future<int> addPatients(Map<String,dynamic> patient) async {
     //final id =  await _patientdb.insert('patient', patient);
     final civilId = int.tryParse(patient['civil_id'].toString());
-    final fileNumber = int.tryParse(patient['file_number'].toString());
+    //final fileNumber = int.tryParse(patient['file_number'].toString());
     final age = int.tryParse(patient['age'].toString());
 
     if (civilId == null) {
         throw Exception('Civil ID must be an integer.');
     }
-    if (fileNumber == null) {
+    /*if (fileNumber == null) {
         throw Exception('File number must be an integer.');
-    }
+    }*/
     if (age == null) {
         throw Exception('Age must be an integer.');
     }
@@ -113,7 +113,7 @@ class PatientDBHelper{
       'civil_id': civilId,
       'first_name': patient['first_name'],
       'last_name': patient['last_name'],
-      'file_number': fileNumber,
+      //'file_number': fileNumber,
       'age': age,
     };
 
@@ -125,7 +125,7 @@ class PatientDBHelper{
         'civil_id': civilId,
         'first_name': cleanPatient['first_name'],
         'last_name': cleanPatient['last_name'],
-        'file_number': fileNumber,
+        //'file_number': fileNumber,
         'age': age,
       });
     } catch (e) {
@@ -425,7 +425,7 @@ static Future<void> deleteSentences(int id) async {
         'civil_id': cid,
         'first_name': patient['first_name'],
         'last_name': patient['last_name'],
-        'file_number': patient['file_number'],
+        //'file_number': patient['file_number'],
         'age': patient['age'],
       });
 
@@ -498,7 +498,7 @@ static Future<void> deleteSentences(int id) async {
           'civil_id': info['civil_id'] ?? int.tryParse(cidKey) ?? 0,
           'first_name': info['first_name'],
           'last_name': info['last_name'],
-          'file_number': info['file_number'],
+          //'file_number': info['file_number'],
           'age': info['age'],
         };
 
@@ -536,7 +536,7 @@ static Future<void> deleteSentences(int id) async {
         'civil_id': info['civil_id'] ?? cid,
         'first_name': info['first_name'],
         'last_name': info['last_name'],
-        'file_number': info['file_number'],
+        //'file_number': info['file_number'],
         'age': info['age'],
       };
 
