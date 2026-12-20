@@ -10,6 +10,7 @@ class PatientDBHelper{
   //initialize and create db
   static Future<void> initPatientDB() async {
     final dbPath = await getDatabasesPath();
+    //await deleteDatabase(join(dbPath, 'patient.db'));
 
     _patientdb = await openDatabase(join(dbPath, 'patient.db'),
         version: 1,

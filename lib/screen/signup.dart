@@ -115,7 +115,10 @@ class _SignupPageState extends State<SignupPage> {
           _civilIDError = 'هذا رمز المستخدم مسجل مسبقا ';
         });
       }
-      } catch (e) {}
+      } catch (e, stackTrace) {
+        debugPrint('Signup error: $e');
+        debugPrintStack(stackTrace: stackTrace);
+      }
 
 
     }

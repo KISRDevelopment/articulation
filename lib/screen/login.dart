@@ -96,16 +96,16 @@ class _LoginPageState extends State<LoginPage> {
                   keyboardType: TextInputType.number,
                   inputFormatters: [
                     FilteringTextInputFormatter.digitsOnly,
-                    LengthLimitingTextInputFormatter(12),
+                    LengthLimitingTextInputFormatter(6),
                   ],
                     decoration: InputDecoration(
                       enabledBorder: OutlineInputBorder(borderSide: BorderSide(color: Colors.black)),
                       focusedBorder: OutlineInputBorder(borderSide: BorderSide(color: Colors.black)),
                       filled: true,
                       fillColor: Colors.white,
-                    labelText: 'الرقم المدني',
+                    labelText: 'رمز المستخدم',
                     helperText:
-                                  'يجب إدخال الرقم المدني ١٢ رقماً',
+                                  'يجب إدخال رمز المستخدم ٦ رقماً',
 
                     labelStyle: TextStyle(
                                 fontSize: 25,
@@ -122,10 +122,10 @@ class _LoginPageState extends State<LoginPage> {
                   
                   validator: (value) {
                     if (value == null || value.isEmpty) {
-                      return 'يرجى إدخال الرقم المدني';
+                      return 'يرجى إدخال رمز المستخدم';
                     }
-                    if (value.length != 12){
-                      return 'يجب أن يكون الرقم المدني من ١٢ رقما';
+                    if (value.length != 6){
+                      return 'يجب أن يكون رمز المستخدم من ٦ رقما';
                     }
                     return null;
                   },

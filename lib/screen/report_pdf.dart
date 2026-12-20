@@ -116,9 +116,9 @@ Future<Uint8List> buildPatientReportPdf(PatientReportData data,
 
         kv(data.fullName, 'الأسم:'),
         pw.SizedBox(height: 6),
-        kv( data.civilId.toString(), 'الرقم المدني:'),
-        pw.SizedBox(height: 6),
-        kv( data.fileNumber, 'رقم الملف:'),
+        kv( data.civilId.toString(), 'رمز المستخدم:'),
+        //pw.SizedBox(height: 6),
+        //kv( data.fileNumber, 'رقم الملف:'),
         pw.Divider(),
 
         tableBlock(title: 'الكلمات',   headers: ['التعليق', 'الكلمة'], rows: wordRows),
