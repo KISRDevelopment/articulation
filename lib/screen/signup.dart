@@ -158,7 +158,7 @@ class _SignupPageState extends State<SignupPage> {
                       focusedBorder: OutlineInputBorder(borderSide: BorderSide(color: Colors.black)),
                       filled: true,
                       fillColor: Colors.white,
-                      helperText: 'يجب إدخال رمز المستخدم 6 رقما',
+                      helperText: 'يجب إدخال رمز المستخدم من ٦ ارقام',
                       labelText: 'رمز المستخدم',
 
                       errorText: _civilIDError,
@@ -188,7 +188,7 @@ class _SignupPageState extends State<SignupPage> {
                       }
 
                       if (value.length != 6){
-                        return 'يجب أن يكون رمز المستخدم من ٦ رقما';
+                        return 'يجب أن يكون رمز المستخدم من ٦ ارقام';
                       }
                       return null;
                     },

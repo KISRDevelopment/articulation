@@ -105,7 +105,7 @@ class _LoginPageState extends State<LoginPage> {
                       fillColor: Colors.white,
                     labelText: 'رمز المستخدم',
                     helperText:
-                                  'يجب إدخال رمز المستخدم ٦ رقماً',
+                                  'يجب إدخال رمز المستخدم من ٦ ارقام',
 
                     labelStyle: TextStyle(
                                 fontSize: 25,
@@ -125,7 +125,7 @@ class _LoginPageState extends State<LoginPage> {
                       return 'يرجى إدخال رمز المستخدم';
                     }
                     if (value.length != 6){
-                      return 'يجب أن يكون رمز المستخدم من ٦ رقما';
+                      return 'يجب أن يكون رمز المستخدم من ٦ ارقام';
                     }
                     return null;
                   },
