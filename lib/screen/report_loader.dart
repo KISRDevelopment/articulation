@@ -20,7 +20,7 @@ Future<PatientReportData> loadPatientReport(int civilId) async {
     civilId: civilId,
     firstName: (p['first_name'] ?? '').toString(),
     lastName:  (p['last_name']  ?? '').toString(),
-    fileNumber:(p['file_number']?? '').toString(),
+    //fileNumber:(p['file_number']?? '').toString(),
     words: words,
     sentences: sentences,
     stories: stories,

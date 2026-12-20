@@ -19,7 +19,7 @@ class _EditPatientPageState extends State<EditPatientPage> {
   TextEditingController _civilIDController = TextEditingController();
   TextEditingController _firstNameController = TextEditingController();
   TextEditingController _lastNameController = TextEditingController();
-  TextEditingController _fileNumController = TextEditingController();
+  //TextEditingController _fileNumController = TextEditingController();
   TextEditingController _ageController = TextEditingController();
 
 
@@ -40,7 +40,7 @@ if (patient != null) {
   _civilIDController.text = patient['civil_id']?.toString() ?? '';
   _firstNameController.text = patient['first_name'] ?? '';
   _lastNameController.text = patient['last_name'] ?? '';
-  _fileNumController.text = patient['file_number']?.toString() ?? '';
+  //_fileNumController.text = patient['file_number']?.toString() ?? '';
   _ageController.text = patient['age']?.toString() ?? '';
 }
   });
@@ -163,15 +163,15 @@ if (patient != null) {
                       focusedBorder: OutlineInputBorder(borderSide: BorderSide(color: Colors.black)),
                       filled: true,
                       fillColor: Colors.white,
-                      labelText: 'الرقم المدني',
+                      labelText: 'رمز المستخدم',
                     ),
                     //maxLines: 2,
-                    validator: (value) {
+                    /*validator: (value) {
                       if (value == null || value.isEmpty) {
                         return 'يرجى إدخال الرقم المدني';
                       }
                       return null;
-                    },
+                    },*/
                   ),
                   SizedBox(height: 20,),
                   TextFormField(
@@ -222,7 +222,7 @@ if (patient != null) {
                       return null;
                     },
                   ),
-SizedBox(height: 20,),
+/*SizedBox(height: 20,),
                   TextFormField(
                     controller: _fileNumController,
                     readOnly: true,
@@ -246,7 +246,7 @@ SizedBox(height: 20,),
                       }
                       return null;
                     },
-                  ),
+                  ),*/
 SizedBox(height: 20,),
                   TextFormField(
                     controller: _ageController,
